@@ -1,0 +1,9 @@
+empire_pack_ci: 9139ca9f1604076cb2d4e0bdd9f1e72dfd4531ed
+files: {}
+roots:
+- csharp/code_execution/SharpSploit
+- csharp/credentials/SharpSploit
+- csharp/management/SharpSploit
+- csharp/persistence/SharpSploit
+- csharp/privesc/SharpSploit
+- csharp/situational_awareness/SharpSploit
