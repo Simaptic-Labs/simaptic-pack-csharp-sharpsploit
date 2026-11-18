@@ -1,0 +1,26 @@
+# Upstream provenance for vendored C# library source under pack/module_source/csharp/.
+# Each library is the tree of the submodule commit Empire-Compiler v3.0.0-beta.1 (c9b8b6e3567c) pins,
+# minus `excluded` binaries (the engine reads only *.cs from a library; reference
+# assemblies and embedded resources come from its own Data/ directories).
+
+sources:
+  SharpSploit:
+    author: Ryan Cobb (cobbr)
+    commit: 4bf3d2aa44d73b674867a1d28cc90a3bd54f100f
+    differs: []
+    excluded:
+    - SharpSploit/References/net35/System.DirectoryServices.dll
+    - SharpSploit/References/net35/System.IdentityModel.dll
+    - SharpSploit/References/net35/System.Management.Automation.dll
+    - SharpSploit/References/net35/System.Management.dll
+    - SharpSploit/References/net35/mscorlib.dll
+    - SharpSploit/References/net40/System.DirectoryServices.dll
+    - SharpSploit/References/net40/System.IdentityModel.dll
+    - SharpSploit/References/net40/System.Management.Automation.dll
+    - SharpSploit/References/net40/System.Management.dll
+    - SharpSploit/References/net40/mscorlib.dll
+    - SharpSploit/Resources/powerkatz_x64.dll
+    - SharpSploit/Resources/powerkatz_x86.dll
+    license: BSD-3-Clause
+    path: ''
+    repo: https://github.com/cobbr/SharpSploit
