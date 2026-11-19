@@ -5,6 +5,12 @@ All notable changes to `empire-pack-csharp-sharpsploit` are documented here, in 
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [1.0.1]
+
+### Fixed
+
+- `ImpersonateProcess`, `ImpersonateUser` and `GetSystem` are now marked `needs_admin: true`, since they need local elevation; `PrivExchange` is now marked `opsec_safe: false`, since it coerces authentication.
+
 ## [1.0.0]
 
 ### Added
