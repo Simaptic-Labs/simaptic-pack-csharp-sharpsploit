@@ -1,4 +1,4 @@
-# empire-pack-csharp-sharpsploit
+# simaptic-pack-csharp-sharpsploit
 
 SharpSploit C# modules (cobbr/SharpSploit)
 
